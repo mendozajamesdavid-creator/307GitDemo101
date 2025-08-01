@@ -1,0 +1,26 @@
+<!-- Created by: James David Mendoza -->
+<!-- Section: 108 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Hompage | Mendoza, James David</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+       
+    <div class="topnav">
+    
+      <a href="#"> Home</a>
+      <a href="#about-myself"> About Me</a>
+      <a href="#gallery"> My Gallery </a>
+      <a href="#hobbies-interest"> Hobbies and Interest </a>
+      <a href="i like to cook, i like to do physical activites such as lifting, running, ">      
+
+    </div>
+    <!-- End -->
+
